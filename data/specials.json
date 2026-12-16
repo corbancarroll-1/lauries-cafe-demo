@@ -1,0 +1,12 @@
+{
+  "_howto": "Update once a week. weekOf is the Monday date (YYYY-MM-DD). The site shows 'Week of ...' and hides the board with a friendly note if it's more than 8 days old, so stale specials never show.",
+  "weekOf": "2026-12-14",
+  "items": [
+    { "label": "Soup", "text": "Minestrone or chilled peach" },
+    { "label": "Salad", "text": "Tomato-cucumber vinaigrette" },
+    { "label": "Muffin", "text": "Apricot" },
+    { "label": "Congealed salad", "text": "Cherry or mandarin orange" },
+    { "label": "Quiche of the day", "text": "Mon–Tue green chili or Lorraine · Wed Lorraine, green chili or tomato Florentine · Thu green chili or tomato Florentine · Fri crab" },
+    { "label": "Entrée of the week", "text": "Laurie's chicken tetrazzini with garden salad and a yeast roll" }
+  ]
+}

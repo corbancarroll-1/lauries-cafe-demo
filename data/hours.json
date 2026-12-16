@@ -1,0 +1,14 @@
+{
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Each day is a list of [open, close] ranges; [] means closed. Add closed dates as YYYY-MM-DD. Set notice.en for a banner, or leave empty.",
+  "weekly": {
+    "mon": [["11:00", "15:00"]],
+    "tue": [["11:00", "15:00"]],
+    "wed": [["11:00", "15:00"]],
+    "thu": [["11:00", "15:00"], ["17:00", "20:00"]],
+    "fri": [["11:00", "15:00"], ["17:00", "20:00"]],
+    "sat": [["11:00", "15:00"]],
+    "sun": []
+  },
+  "closedDates": ["2026-12-25", "2027-01-01"],
+  "notice": { "en": "" }
+}

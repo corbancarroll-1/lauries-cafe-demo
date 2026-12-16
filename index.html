@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Fallback CSP for hosts that can't send headers. Real headers live in _headers / vercel.json. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Laurie's Cafe | Tea-room lunch off the Square, Georgetown TX</title>
+  <meta name="description" content="Laurie's Cafe, 612 S Main St, Georgetown, Texas. Chicken salad, quiche, congealed salad and Texas sheet cake since 1994. Weekly specials, harp music on Wednesdays, whole quiches to order.">
+  <meta name="theme-color" content="#1f2547">
+  <meta property="og:title" content="Laurie's Cafe · Georgetown, TX">
+  <meta property="og:description" content="Lunch off the Square since 1994. This week's specials, hours and whole-quiche orders.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js"></script>
+  <script src="js/specials.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Laurie's Cafe","telephone":"+1-512-969-5089","servesCuisine":["American","Tea room","Salads","Quiche"],"priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"612 S Main St","addressLocality":"Georgetown","addressRegion":"TX","postalCode":"78626","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"11:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Thursday","Friday"],"opens":"17:00","closes":"20:00"}]}</script>
+  <script type="application/json" id="hours-fallback">{"weekly":{"mon":[["11:00","15:00"]],"tue":[["11:00","15:00"]],"wed":[["11:00","15:00"]],"thu":[["11:00","15:00"],["17:00","20:00"]],"fri":[["11:00","15:00"],["17:00","20:00"]],"sat":[["11:00","15:00"]],"sun":[]}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="notice" data-notice hidden></p>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><img src="assets/img/teapot.svg" alt="" width="40" height="34"><span>Laurie's <i>Cafe</i></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle><span class="visually-hidden">Menu</span><span class="bars" aria-hidden="true"></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary" data-nav>
+        <ul role="list">
+          <li><a href="#specials">This week</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#order">Whole quiche &amp; parties</a></li>
+          <li><a href="#visit">Hours &amp; visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="since reveal">Off the Square since <span data-count="1994">1994</span></p>
+          <h1 id="hero-title" class="reveal">Chicken salad, <i>quiche</i> &amp; a proper pot of tea.</h1>
+          <p class="lede reveal">A Georgetown lunch tradition at 612 South Main. Recipes that haven't changed in decades, teapots donated by regulars, and harp music on Wednesdays.</p>
+          <div class="cta-row reveal">
+            <a class="btn btn-ink" href="#specials">See this week's specials</a>
+            <a class="status" href="#visit" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Lunch Mon–Sat 11–3</span></a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <img src="assets/img/tea-table.svg" alt="" width="520" height="520">
+        </div>
+      </div>
+    </section>
+
+    <section class="specials" id="specials" aria-labelledby="specials-title">
+      <div class="wrap specials-grid">
+        <div class="reveal">
+          <p class="eyebrow">The specials board</p>
+          <h2 id="specials-title">This week at Laurie's</h2>
+          <p>Soup, salad, muffin, congealed salad, a quiche for every day and one entrée of the week. Always dated, so you know it's current.</p>
+          <p class="harp"><img src="assets/img/harp.svg" alt="" width="40" height="48"><span><b>Harp music Wednesdays</b><br>Kristen &amp; Addie Gibbs, 12:15 to 1:15 PM</span></p>
+        </div>
+        <article class="board reveal" data-specials aria-labelledby="board-week">
+          <p class="board-week" id="board-week" data-specials-week>Week of December 14, 2026 (Mon–Sat Dec 14–19)</p>
+          <p class="board-stale" data-specials-stale hidden>New specials are on the way. Call <a href="tel:+15129695089">(512) 969-5089</a> for today's soup and quiche.</p>
+          <ul class="board-list" role="list" data-specials-list>
+            <li><h3>Soup</h3><p>Minestrone or chilled peach</p></li>
+            <li><h3>Salad</h3><p>Tomato-cucumber vinaigrette</p></li>
+            <li><h3>Muffin</h3><p>Apricot</p></li>
+            <li><h3>Congealed salad</h3><p>Cherry or mandarin orange</p></li>
+            <li><h3>Quiche of the day</h3><p>Mon–Tue green chili or Lorraine · Wed Lorraine, green chili or tomato Florentine · Thu green chili or tomato Florentine · Fri crab</p></li>
+            <li><h3>Entrée of the week</h3><p>Laurie's chicken tetrazzini with garden salad and a yeast roll</p></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Every day</p>
+          <h2 id="menu-title">The regulars</h2>
+          <p class="note"><span class="guess">Add prices</span> Dishes are the cafe's known favorites. The current site lists no prices, so these need the owner's numbers.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal"><img src="assets/img/icon-salad.svg" alt="" width="64" height="64"><h3>Chicken salad</h3><p>The one people drive across town for. On greens, a croissant or as a trio.</p></article>
+          <article class="card reveal"><img src="assets/img/icon-quiche.svg" alt="" width="64" height="64"><h3>Quiche</h3><p>Baked daily, by the slice or whole with a day's notice.</p></article>
+          <article class="card reveal"><img src="assets/img/icon-jello.svg" alt="" width="64" height="64"><h3>Congealed salad</h3><p>Our take on the church-supper classic. Flavors change weekly.</p></article>
+          <article class="card reveal"><img src="assets/img/icon-cake.svg" alt="" width="64" height="64"><h3>Texas sheet cake</h3><p>Fudgy, pecan-topped, and worth saving room for.</p></article>
+          <article class="card reveal"><img src="assets/img/icon-salad.svg" alt="" width="64" height="64"><h3>Tuna, cobb &amp; broccoli salads</h3><p>Lunch-plate favorites, mix and match.</p></article>
+          <article class="card reveal"><img src="assets/img/teapot.svg" alt="" width="64" height="54"><h3>Tea, beer &amp; wine</h3><p>Hot tea in a real teapot, plus beer and wine.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <figure class="photo-slot reveal">
+          <img src="assets/img/room-slot.svg" alt="Illustration standing in for a photo of the dining room's teapot collection" width="640" height="480" loading="lazy">
+          <figcaption><span class="guess">Photo slot</span> Teapot wall photo goes here (from the cafe's Instagram).</figcaption>
+        </figure>
+        <div class="reveal">
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">Same recipes. Same teapots. New hands.</h2>
+          <p>Laurie Locke, a recipe columnist, opened the original cafe in <span data-count="1994">1994</span>. Volunteers once waited tables just for the tips, and regulars started bringing teapots. The sturdy ones still pour your tea today.</p>
+          <p>Don and Beth Ernest took over in December 2016 and kept the recipes exactly as they were. Since then they've added beer and wine, Thursday and Friday dinners, and whole quiches and casseroles to take home.</p>
+          <ul class="stats" role="list">
+            <li><b><span data-count="32">32</span></b> years of lunch</li>
+            <li><b><span data-count="6">6</span></b> lunches a week</li>
+            <li><b><span data-count="2">2</span></b> dinner nights</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="order" id="order" aria-labelledby="order-title">
+      <div class="wrap order-grid">
+        <div class="reveal">
+          <p class="eyebrow">Take it home</p>
+          <h2 id="order-title">Whole quiches, casseroles &amp; party trays</h2>
+          <p>Hosting a shower, a bridge club or a Sunday lunch? Tell us what you need and when. We'll call to confirm.</p>
+          <p class="note"><span class="guess">Demo</span> This form isn't connected yet. Lead times are a guess until the cafe confirms.</p>
+        </div>
+        <form class="order-form reveal" data-demo-form action="#" method="post">
+          <div class="row">
+            <div class="field"><label for="o-name">Your name</label><input id="o-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="o-name-error"><p class="field-error" id="o-name-error" aria-live="polite"></p></div>
+            <div class="field"><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required aria-describedby="o-phone-error"><p class="field-error" id="o-phone-error" aria-live="polite"></p></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="o-what">What would you like?</label>
+              <select id="o-what" name="what" required aria-describedby="o-what-error">
+                <option value="">Choose one</option>
+                <option>Whole quiche</option>
+                <option>Chicken salad by the pound</option>
+                <option>Frozen lasagna or casserole</option>
+                <option>Party / event tray</option>
+              </select><p class="field-error" id="o-what-error" aria-live="polite"></p></div>
+            <div class="field"><label for="o-date">Pickup date</label><input id="o-date" name="date" type="date" data-min-today required aria-describedby="o-date-hint o-date-error"><p class="hint" id="o-date-hint">Please allow at least 24 hours.</p><p class="field-error" id="o-date-error" aria-live="polite"></p></div>
+          </div>
+          <div class="field"><label for="o-notes">Details <span class="opt">(optional)</span></label><textarea id="o-notes" name="notes" rows="3" maxlength="600" aria-describedby="o-notes-error"></textarea><p class="field-error" id="o-notes-error" aria-live="polite"></p></div>
+          <div class="hp" aria-hidden="true"><label for="o-website">Website</label><input id="o-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="btn btn-ink" type="submit">Send request</button>
+          <p class="form-status" data-form-status role="status" data-msg-ok="Thank you! This is a demo, so nothing was sent. On the live site the cafe gets your request and calls you back."></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div class="reveal">
+          <p class="eyebrow">One phone. One set of hours.</p>
+          <h2 id="visit-title">Come for lunch</h2>
+          <p class="status status-lg" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>…</span></p>
+          <p class="addr">612 S Main St, Georgetown, TX 78626<br>One block north of the Square</p>
+          <div class="cta-row">
+            <a class="btn btn-ink" href="tel:+15129695089">Call (512) 969-5089</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Laurie%27s+Cafe+612+S+Main+St+Georgetown+TX" target="_blank" rel="noopener">Directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
+          </div>
+          <p class="note"><span class="guess">Confirm</span> Hours and phone are from the cafe's current site. Older listings show (512) 863-5875 and Saturday dinner, so confirm which is right.</p>
+        </div>
+        <table class="hours-table reveal">
+          <caption class="visually-hidden">Weekly hours</caption>
+          <thead><tr><th scope="col">Day</th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr></thead>
+          <tbody>
+            <tr data-day="mon"><th scope="row">Monday</th><td>11 – 3</td><td>–</td></tr>
+            <tr data-day="tue"><th scope="row">Tuesday</th><td>11 – 3</td><td>–</td></tr>
+            <tr data-day="wed"><th scope="row">Wednesday</th><td>11 – 3 <small>+ harp</small></td><td>–</td></tr>
+            <tr data-day="thu"><th scope="row">Thursday</th><td>11 – 3</td><td>5 – 8</td></tr>
+            <tr data-day="fri"><th scope="row">Friday</th><td>11 – 3</td><td>5 – 8</td></tr>
+            <tr data-day="sat"><th scope="row">Saturday</th><td>11 – 3</td><td>–</td></tr>
+            <tr data-day="sun"><th scope="row">Sunday</th><td colspan="2">Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p class="foot-name">Laurie's <i>Cafe</i></p>
+      <p>612 S Main St · Georgetown, TX 78626 · <a href="tel:+15129695089">(512) 969-5089</a> · <a href="https://www.instagram.com/lauriescafegeorgetown/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      <p class="small">© <span data-year>2026</span> Laurie's Cafe. Demo redesign concept: confirm prices, hours and phone before launch.</p>
+    </div>
+  </footer>
+</body>
+</html>
