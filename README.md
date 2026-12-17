@@ -13,12 +13,13 @@ Their current site (lauriescafe.com) is a reused template: a nav link labelled "
 ## What's real vs. guessed
 | Item | Source |
 |---|---|
-| Hours (Mon–Sat 11–3, Thu–Fri 5–8), phone (512) 969-5089, harpists, this week's specials | lauriescafe.com (Dec 2026) |
-| History, owners, menu favorites, whole quiches with notice | Community Impact 2018; Williamson County Sun |
-| Old phone (512) 863-5875 and Saturday dinner | Older listings: **confirm which is right** |
-| Prices | **None shown**: add the cafe's |
+| Hours (Mon–Sat 11–3, Thu–Fri 5–8), phone (512) 969-5089, harpists, this week's specials | lauriescafe.com + Google Maps (Dec 2026) |
+| Sandwich, salad, whole quiche, casserole and dessert prices | The cafe's printed menu (Google Maps photo) |
+| 4.5★ / 271 reviews; coconut cream pie and chicken salad sandwich are the most-mentioned dishes | Google Maps |
+| History, owners, donated teapots | Community Impact 2018; Williamson County Sun |
+| Old phone (512) 863-5875 | Still on older listings: the redesign fixes it |
 | 24h lead time on orders | **Guess** |
-| Photos | **Illustrated slots**: pull from Instagram @lauriescafegeorgetown |
+| Photos | Customer photos on Google Maps |
 
 Look: DM Serif Display + Karla, navy / teapot rose / mint.
 
@@ -30,6 +31,6 @@ Look: DM Serif Display + Karla, navy / teapot rose / mint.
 - Live open/closed status in Central Time from `data/hours.json`: the owner edits one file.
 
 ## Before going live
-- Replace illustrated photo slots with the business's own photos (Google Maps / Facebook / Instagram).
+- Photos are customer/owner shots from Google Maps: swap for the business's own before launch.
 - Confirm everything marked Guess / Confirm / Demo on the page.
 - Wire any form to a real endpoint and add its host to `connect-src` / `form-action`.

@@ -50,8 +50,8 @@
             <a class="status" href="#visit" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Lunch Mon–Sat 11–3</span></a>
           </div>
         </div>
-        <div class="hero-art reveal" aria-hidden="true">
-          <img src="assets/img/tea-table.svg" alt="" width="520" height="520">
+        <div class="hero-art reveal">
+          <img class="hero-photo" src="assets/img/storefront.webp" alt="Laurie's Cafe front porch on Main Street: a blue script sign, an Open sign in the window, flower pots and a white rocking chair" width="320" height="686">
         </div>
       </div>
     </section>
@@ -83,16 +83,37 @@
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow">Every day</p>
-          <h2 id="menu-title">The regulars</h2>
-          <p class="note"><span class="guess">Add prices</span> Dishes are the cafe's known favorites. The current site lists no prices, so these need the owner's numbers.</p>
+          <h2 id="menu-title">The regulars, with prices</h2>
+          <p class="note">From the cafe's printed menu. Coconut cream pie and the chicken salad sandwich are the two dishes reviewers mention most.</p>
         </div>
-        <div class="cards">
-          <article class="card reveal"><img src="assets/img/icon-salad.svg" alt="" width="64" height="64"><h3>Chicken salad</h3><p>The one people drive across town for. On greens, a croissant or as a trio.</p></article>
-          <article class="card reveal"><img src="assets/img/icon-quiche.svg" alt="" width="64" height="64"><h3>Quiche</h3><p>Baked daily, by the slice or whole with a day's notice.</p></article>
-          <article class="card reveal"><img src="assets/img/icon-jello.svg" alt="" width="64" height="64"><h3>Congealed salad</h3><p>Our take on the church-supper classic. Flavors change weekly.</p></article>
-          <article class="card reveal"><img src="assets/img/icon-cake.svg" alt="" width="64" height="64"><h3>Texas sheet cake</h3><p>Fudgy, pecan-topped, and worth saving room for.</p></article>
-          <article class="card reveal"><img src="assets/img/icon-salad.svg" alt="" width="64" height="64"><h3>Tuna, cobb &amp; broccoli salads</h3><p>Lunch-plate favorites, mix and match.</p></article>
-          <article class="card reveal"><img src="assets/img/teapot.svg" alt="" width="64" height="54"><h3>Tea, beer &amp; wine</h3><p>Hot tea in a real teapot, plus beer and wine.</p></article>
+        <div class="menu-grid">
+          <div class="menu-col reveal">
+            <h3>Sandwiches</h3>
+            <p class="sub">With Sun Chips. Add any side for $4.95.</p>
+            <ul role="list" class="priced">
+              <li><span>Chicken, ham, tuna, egg or pimento cheese salad sandwich<small>On wheat, sourdough or a croissant</small></span><b>$12.95</b></li>
+              <li><span>Ultimate grilled cheese<small>Cheddar and bacon on Texas toast</small></span><b>$12.95</b></li>
+              <li><span>Classic BLT</span><b>$13.95</b></li>
+              <li><span>Grilled chicken breast sandwich</span><b>$14.95</b></li>
+              <li><span>Ultimate chicken breast<small>Honey BBQ and Swiss</small></span><b>$15.95</b></li>
+              <li><span>Old-fashioned burger</span><b>$13.95</b></li>
+              <li><span>Bacon cheeseburger</span><b>$16.95</b></li>
+            </ul>
+            <h3>Sides</h3>
+            <p class="sides">Potato cakes · fries · sweet potato fries · fried pickles · Texas toothpicks · fresh fruit · cup of soup · broccoli salad · congealed salad · garden salad · tomato-cucumber vinaigrette</p>
+          </div>
+          <div class="menu-col reveal">
+            <figure class="menu-photo"><img src="assets/img/chicken-salad-croissant.webp" alt="Chicken salad on a croissant with lettuce and house chips" width="1200" height="568" loading="lazy"></figure>
+            <h3>Salads to go</h3>
+            <p class="sub">Chicken, tuna, egg, ham, pimento cheese, broccoli, tomato-cucumber vinaigrette, fresh fruit</p>
+            <ul role="list" class="priced">
+              <li><span>Cup</span><b>$6.95</b></li>
+              <li><span>Pint</span><b>$12.95</b></li>
+              <li><span>Quart</span><b>$24.95</b></li>
+            </ul>
+            <h3>Kids' corner</h3>
+            <p class="sub">PB&amp;J, grilled cheese, chicken tenders or corn dog, with fruit or chips · <b>$8.95</b></p>
+          </div>
         </div>
       </div>
     </section>
@@ -100,8 +121,8 @@
     <section class="story" aria-labelledby="story-title">
       <div class="wrap story-grid">
         <figure class="photo-slot reveal">
-          <img src="assets/img/room-slot.svg" alt="Illustration standing in for a photo of the dining room's teapot collection" width="640" height="480" loading="lazy">
-          <figcaption><span class="guess">Photo slot</span> Teapot wall photo goes here (from the cafe's Instagram).</figcaption>
+          <img src="assets/img/dining-room.webp" alt="The dining room: patterned tablecloths, a shelf of donated teapots above a longhorn painting, wreaths and a wooden flag" width="916" height="686" loading="lazy">
+          <figcaption>Yes, those are the teapots.</figcaption>
         </figure>
         <div class="reveal">
           <p class="eyebrow">Our story</p>
@@ -110,6 +131,7 @@
           <p>Don and Beth Ernest took over in December 2016 and kept the recipes exactly as they were. Since then they've added beer and wine, Thursday and Friday dinners, and whole quiches and casseroles to take home.</p>
           <ul class="stats" role="list">
             <li><b><span data-count="32">32</span></b> years of lunch</li>
+            <li><b><span data-count="4.5" data-decimals="1">4.5</span>★</b> from 271 Google reviews</li>
             <li><b><span data-count="6">6</span></b> lunches a week</li>
             <li><b><span data-count="2">2</span></b> dinner nights</li>
           </ul>
@@ -121,9 +143,18 @@
       <div class="wrap order-grid">
         <div class="reveal">
           <p class="eyebrow">Take it home</p>
-          <h2 id="order-title">Whole quiches, casseroles &amp; party trays</h2>
+          <h2 id="order-title">Whole quiches, casseroles &amp; pies</h2>
           <p>Hosting a shower, a bridge club or a Sunday lunch? Tell us what you need and when. We'll call to confirm.</p>
-          <p class="note"><span class="guess">Demo</span> This form isn't connected yet. Lead times are a guess until the cafe confirms.</p>
+          <ul role="list" class="priced take">
+            <li><span>Whole quiche<small>Green chili, Lorraine, tomato Florentine or crab</small></span><b>$39.95</b></li>
+            <li><span>Frozen casserole, serves 2 / 4<small>King Ranch, tetrazzini, lasagna, enchiladas and more</small></span><b>$15.95 / $31.95</b></li>
+            <li><span>1886 chocolate cake</span><b>$35.95</b></li>
+            <li><span>Coconut cream or buttermilk chess pie</span><b>$30.95</b></li>
+            <li><span>Peach cobbler</span><b>$29.95</b></li>
+            <li><span>Whole congealed salad</span><b>$29.95</b></li>
+          </ul>
+          <figure class="pie"><img src="assets/img/coconut-pie.webp" alt="A slice of coconut cream pie with whipped cream and toasted coconut" width="515" height="686"></figure>
+          <p class="note"><span class="guess">Demo</span> This form isn't connected yet. The 24-hour lead time is a guess until the cafe confirms.</p>
         </div>
         <form class="order-form reveal" data-demo-form action="#" method="post">
           <div class="row">
@@ -134,10 +165,11 @@
             <div class="field"><label for="o-what">What would you like?</label>
               <select id="o-what" name="what" required aria-describedby="o-what-error">
                 <option value="">Choose one</option>
-                <option>Whole quiche</option>
-                <option>Chicken salad by the pound</option>
-                <option>Frozen lasagna or casserole</option>
-                <option>Party / event tray</option>
+                <option>Whole quiche ($39.95)</option>
+                <option>Frozen casserole ($15.95 / $31.95)</option>
+                <option>Whole pie, cake or cobbler</option>
+                <option>Salad by the pint or quart</option>
+                <option>Whole congealed salad ($29.95)</option>
               </select><p class="field-error" id="o-what-error" aria-live="polite"></p></div>
             <div class="field"><label for="o-date">Pickup date</label><input id="o-date" name="date" type="date" data-min-today required aria-describedby="o-date-hint o-date-error"><p class="hint" id="o-date-hint">Please allow at least 24 hours.</p><p class="field-error" id="o-date-error" aria-live="polite"></p></div>
           </div>
@@ -160,7 +192,7 @@
             <a class="btn btn-ink" href="tel:+15129695089">Call (512) 969-5089</a>
             <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Laurie%27s+Cafe+612+S+Main+St+Georgetown+TX" target="_blank" rel="noopener">Directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
           </div>
-          <p class="note"><span class="guess">Confirm</span> Hours and phone are from the cafe's current site. Older listings show (512) 863-5875 and Saturday dinner, so confirm which is right.</p>
+          <p class="note">Hours and phone match the cafe's site and Google. Older listings still show (512) 863-5875, which this fixes.</p>
         </div>
         <table class="hours-table reveal">
           <caption class="visually-hidden">Weekly hours</caption>
@@ -183,7 +215,7 @@
     <div class="wrap foot">
       <p class="foot-name">Laurie's <i>Cafe</i></p>
       <p>612 S Main St · Georgetown, TX 78626 · <a href="tel:+15129695089">(512) 969-5089</a> · <a href="https://www.instagram.com/lauriescafegeorgetown/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-      <p class="small">© <span data-year>2026</span> Laurie's Cafe. Demo redesign concept: confirm prices, hours and phone before launch.</p>
+      <p class="small">© <span data-year>2026</span> Laurie's Cafe. Demo redesign concept. Prices from the cafe's printed menu; photos from Google Maps.</p>
     </div>
   </footer>
 </body>

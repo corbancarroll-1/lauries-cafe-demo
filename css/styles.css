@@ -156,3 +156,16 @@ h2 { font-size: clamp(2.1rem, 4.8vw, 3.4rem); color: var(--navy); }
   .site-nav ul { flex-direction: column; }
 }
 @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+.hero-photo { width: auto; max-height: 560px; margin-inline: auto; border-radius: 999px 999px 1.25rem 1.25rem; border: 8px solid #fff; box-shadow: 0 30px 60px rgb(31 37 71 / .25); }
+.menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.menu-col h3 { font-size: 1.7rem; color: var(--navy); margin-top: 1.5rem; }
+.menu-col h3:first-child { margin-top: 0; }
+.sub { color: #555a72; margin-top: .25rem; }
+.priced li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px dashed #e3d9d0; }
+.priced small { display: block; color: #555a72; font-size: .9rem; }
+.priced b { color: var(--rose); white-space: nowrap; }
+.sides { margin-top: .5rem; }
+.menu-photo img { width: 100%; border-radius: 1.25rem; }
+.take { margin-top: 1.25rem; }
+.pie img { width: 55%; margin-top: 1.5rem; border-radius: 1.25rem; transform: rotate(-2deg); box-shadow: 0 20px 40px rgb(31 37 71 / .15); }
+@media (max-width: 900px) { .menu-grid { grid-template-columns: 1fr; } .hero-photo { max-height: 420px; } }
